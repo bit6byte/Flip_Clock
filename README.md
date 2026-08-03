@@ -223,13 +223,12 @@ This project is proprietary software. All rights reserved.
 **Ahmed Khan**  
 *Computer Science Student & Developer*
 
-**Specialization:** Full-stack web development  
-**Education:** Diploma in Software Engineering at Aptech
+
 
 ### Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedkhan-dev99)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bitbyte-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bit6byte-dev)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bit6byte@gmail.com)
 
 </div>
@@ -242,7 +241,7 @@ For questions, bug reports, or feature requests:
 
 - **Email:** bit6byte@gmail.com
 - **Subject:** Flip Clock App Support
-- **GitHub Issues:** [Create an issue](https://github.com/bitbyte-dev/Flip_Clock/issues)
+- **GitHub Issues:** [Create an issue](https://github.com/bit6byte-dev/Flip_Clock/issues)
 
 ---
 

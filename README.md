@@ -1,87 +1,267 @@
-# <p align="center">⏰ Flip Clock</p>
 
-<p align="center">
-  <strong>A beautifully crafted Android flip clock with smooth animations, real-time battery monitoring, and deep customization.</strong>
-</p>
+# Flip Clock ⏰
 
-<p align="center">
-  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.12%2B-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"></a>
-  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
-  <a href="https://github.com/bit6byte/Flip_Clock/releases"><img src="https://img.shields.io/badge/Version-1.0.0-6366F1?style=for-the-badge" alt="Version"></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#features">Features</a> •
-  <a href="#screenshots">Screenshots</a> •
-  <a href="#tech-stack">Tech Stack</a> •
-  <a href="#design">Design</a> •
-  <a href="#config">Config</a> •
-  <a href="#usage">Usage</a> •
-  <a href="#developer">Developer</a>
-</p>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=for-the-badge)
+
+**A beautiful, feature-rich flip clock app with customizable settings and battery monitoring**
+
+[Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Screenshots](#-screenshots) • [Tech Stack](#-tech-stack) • [Contributing](#-contributing)
+
+</div>
 
 ---
 
-## 📌 About the App
+## 📱 About
 
-**Flip Clock** is a beautifully designed Android application that displays time in an elegant flip clock format. Built with Flutter, it features smooth 60fps animations, real-time battery monitoring, and various customization options to enhance your desktop or bedside viewing experience.
+**Flip Clock** is a beautifully designed Android application that displays time in an elegant flip clock format. Built with Flutter, it features smooth animations, real-time battery monitoring, and various customization options to enhance your experience.
 
-* 🎨 **Customizable:** Dynamic Themes & Flexible Display Options
-* 🔋 **Battery Monitor:** Real-time Level & Status Tracking
-* ⚡ **Performant:** Ultra-smooth 60fps Card Flip Animations
+### Key Highlights
+- 🎨 Beautiful flip clock animations with realistic card flips
+- 🔋 Real-time battery monitoring with animated indicators
+- 🎯 Customizable display settings (fullscreen, landscape mode)
+- 📱 Responsive design that adapts to all screen sizes
+- ⚡ Keep screen on functionality
+- 🎨 Custom fonts and dark theme
 
 ---
 
 ## ✨ Features
 
-### ⏱️ Flip Clock Engine
-* **12-Hour Format:** Time displayed with clear AM/PM indicators.
-* **Real-time Seconds:** Live seconds counter with realistic mechanical flip transitions.
-* **Date Display:** Full date shown in `DD/MM/YYYY` format alongside the current day of the week.
-* **Split Line Effect:** Authentic center-split card design on every digit.
-* **Custom Typography:** Integrated `TitanOne` display font for a bold, retro clock aesthetic.
+### 🕐 Flip Clock Display
+- **12-hour format** with AM/PM indicator
+- **Real-time seconds** display
+- **Date display** in DD/MM/YYYY format
+- **Day of week** shown in full
+- **Smooth flip animations** with realistic card transitions
+- **Split line effect** for authentic flip clock look
 
-### 🔋 Battery Intelligence
-* **Real-Time Level:** Live battery percentage updated continuously.
-* **Dynamic Icons:** 6 distinct battery states that automatically change based on charge level.
-* **Status Indicators:**
-  * 🟢 **Green:** Charging active
-  * 🔴 **Red:** Low battery ($\le 20\%$)
-  * ⚪ **Gray:** Normal discharge mode
+### 🔋 Battery Monitoring
+- **Real-time battery level** percentage display
+- **Dynamic battery icons** (6 different states based on level)
+- **Color-coded status:**
+  - 🟢 Green: Charging
+  - 🔴 Red: Low battery (≤20%)
+  - ⚪ Gray: Normal
+- **Animated transitions** between battery states
+- **Battery state detection** (charging, discharging, full)
 
-### 📺 Display & Interaction Controls
-* **Sticky Fullscreen:** Immersive borderless presentation.
-* **Orientation Locking:** Quick toggles for portrait and landscape modes.
-* **Keep Screen On:** Prevents system sleep mode while active.
-* **Tap Gestures:** Tap clock elements to toggle fullscreen controls instantly.
+### 🎛️ Display Controls
+- **Full Screen Mode:** Immersive sticky fullscreen experience
+- **Landscape Mode:** Toggle between portrait and landscape orientations
+- **Keep Screen On:** Prevent screen from turning off
+- **Tap to Toggle:** Tap clock widgets to enter/exit fullscreen
 
-### ⚙️ Settings & Info
-* Displays App Name, Version, Build Number, and Developer Metadata.
-* Quick links to official Privacy Policy and Project Repositories.
+### ⚙️ Settings Screen
+- **App Information:**
+  - App name, version, and build number
+- **Developer Information:**
+  - Developer profile and contact details
+  - Privacy policy access
+- **Display Settings:**
+  - Full screen mode status
+  - Landscape mode status
+- **Battery Settings:**
+  - Battery indicator visibility toggle
+  - Current battery level display
+- **Screen Settings:**
+  - Keep screen on status
+
+### 🎯 Navigation Controls
+Easy-to-use bottom navigation with tooltips:
+- **Fullscreen Toggle:** Enter/exit fullscreen mode
+- **Rotate Screen:** Toggle landscape orientation
+- **Battery Toggle:** Show/hide battery indicator
+- **Keep Screen On:** Toggle wakelock functionality
+- **Settings:** Navigate to settings screen
 
 ---
 
-## 📱 Screenshots
+## 📸 Screenshots
 
-| Main Clock Screen | Fullscreen Mode | Battery Details | Settings View |
-| :---: | :---: | :---: | :---: |
-| *(Add Image Link)* | *(Add Image Link)* | *(Add Image Link)* | *(Add Image Link)* |
+<div align="center">
+
+### Portrait Mode
+*Beautiful flip clock display with battery indicator in portrait orientation*
+
+<p align="center">
+  <img src="vertical.PNG" width="300" alt="Portrait Mode 1" />
+  <img src="vertical_1.PNG" width="300" alt="Portrait Mode 2" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Dependencies
+### Landscape Mode
+*Wide view with battery badge positioned at the top*
 
-* **Framework:** [Flutter](https://flutter.dev) (Dart)
-* **Design & Typography:** TitanOne Custom Font
-* **Icons:** Lucide / Material Icons
+<p align="center">
+  <img src="horizontal.PNG" width="650" alt="Landscape Mode" />
+</p>
 
-```yaml
-# pubspec.yaml dependencies snippet
-dependencies:
-  flutter:
-    sdk: flutter
-  cupertino_icons: ^1.0.8
-  battery_plus: ^6.2.1
-  wakelock_plus: ^1.2.1
-  flutter_svg: ^2.0.10+1
+---
+
+### Settings Screen
+*Comprehensive settings with app and developer information*
+
+<p align="center">
+  <img src="settings.PNG" width="300" alt="Settings Screen" />
+</p>
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+### Core Technologies
+- **Framework:** Flutter (SDK ^3.12.2)
+- **Language:** Dart
+- **Platform:** Android (API 21+)
+
+### Key Dependencies
+
+#### UI & Animation
+- **[flip_board](https://pub.dev/packages/flip_board)** (^1.0.0) - Flip clock animation widget
+- **[animated_digit](https://pub.dev/packages/animated_digit)** (^3.0.0) - Animated digit transitions
+- **[flutter_screenutil](https://pub.dev/packages/flutter_screenutil)** (^5.9.3) - Responsive UI scaling
+
+#### State Management
+- **[provider](https://pub.dev/packages/provider)** (^6.1.5+1) - State management solution
+
+#### Device Features
+- **[battery_plus](https://pub.dev/packages/battery_plus)** (^7.1.1) - Battery level and state monitoring
+- **[wakelock_plus](https://pub.dev/packages/wakelock_plus)** (^1.2.0) - Keep screen on functionality
+- **[url_launcher](https://pub.dev/packages/url_launcher)** (^6.3.1) - Launch URLs and email clients
+
+#### Utilities
+- **[intl](https://pub.dev/packages/intl)** (^0.20.3) - Internationalization and date formatting
+
+### Dev Dependencies
+- **flutter_test** - Testing framework
+- **flutter_lints** (^6.0.0) - Code linting
+- **flutter_launcher_icons** (^0.13.1) - App icon generation
+- **change_app_package_name** (^1.5.0) - Package name changer
+
+---
+
+## 📱 Usage
+
+### Basic Controls
+- **Tap on clock widgets** to toggle fullscreen mode
+- **Use bottom navigation buttons** to control various settings
+- **Navigate to settings** for more options and information
+
+### Settings
+1. Tap the **Settings** button (gear icon) in bottom navigation
+2. View app information and developer details
+3. Toggle display options (fullscreen, landscape, battery indicator)
+4. Access privacy policy and contact developer
+
+### Display Modes
+- **Portrait Mode:** Default orientation with battery badge at bottom
+- **Landscape Mode:** Wide view with battery badge at top
+- **Fullscreen Mode:** Immersive experience without navigation bar
+
+---
+
+## 🎨 Design System
+
+### Color Palette
+```dart
+Background:      #000000 (Pure Black)
+Sub Background:  #111111 (Dark Gray)
+Text:            #FFFFFF (White)
+Sub Text:        #9D9D9D (Gray)
+Border:          #3A3A3C (Dark Gray)
+```
+
+### Typography
+- **Primary Font:** TitanOne (Custom display font)
+- **Time Display:** 210.sp (responsive)
+- **Secondary Text:** 22.sp
+- **Icon Size:** 20.sp
+
+### Responsive Design
+- **Base Design Size:** 360x690
+- **Framework:** flutter_screenutil for responsive scaling
+- **Orientation:** Portrait mode (configurable)
+- **Split Screen:** Supported
+
+---
+
+## 🔧 Configuration
+
+### Android Configuration
+- **Package Name:** `com.bit6byte.flip_clock`
+- **Min SDK:** 21 (Android 5.0)
+- **Target SDK:** Latest Flutter SDK
+- **Java Version:** 17
+- **Kotlin JVM Target:** 17
+
+### Permissions
+- **Battery Stats:** Read battery level and state
+- **Wake Lock:** Keep screen on
+- **System UI:** Fullscreen and immersive mode
+
+---
+
+## 📝 License
+
+This project is proprietary software. All rights reserved.
+
+**Copyright © 2026 Bit6Byte. All rights reserved.**
+
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+**Ahmed Khan**  
+*Computer Science Student & Developer*
+
+
+
+### Connect with me
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedkhan-dev99)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bit6byte)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bit6byte@gmail.com)
+
+</div>
+
+---
+
+## 📞 Support
+
+For questions, bug reports, or feature requests:
+
+- **Email:** bit6byte@gmail.com
+- **Subject:** Flip Clock App Support
+- **GitHub Issues:** [Create an issue](https://github.com/bit6byte/Flip_Clock/issues)
+
+---
+
+## 🙏 Acknowledgments
+
+- [Flutter](https://flutter.dev/) - Amazing cross-platform framework
+- [flip_board](https://pub.dev/packages/flip_board) - Flip clock animation widget
+- All contributors and supporters
+
+---
+
+
+
+---
+
+<div align="center">
+
+**Made with ❤️ by [Bit6Byte](https://github.com/bitbyte)**
+
+*Last Updated: 2026 | Version: 1.0.0*
+
+</div>

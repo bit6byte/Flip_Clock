@@ -87,11 +87,28 @@ Easy-to-use bottom navigation with tooltips:
 ### Portrait Mode
 *Beautiful flip clock display with battery indicator in portrait orientation*
 
+<p align="center">
+  <img src="vertical.PNG" width="300" alt="Portrait Mode 1" />
+  <img src="vertical_1.PNG" width="300" alt="Portrait Mode 2" />
+</p>
+
+---
+
 ### Landscape Mode
 *Wide view with battery badge positioned at the top*
 
+<p align="center">
+  <img src="horizontal.PNG" width="650" alt="Landscape Mode" />
+</p>
+
+---
+
 ### Settings Screen
 *Comprehensive settings with app and developer information*
+
+<p align="center">
+  <img src="settings.PNG" width="300" alt="Settings Screen" />
+</p>
 
 </div>
 
